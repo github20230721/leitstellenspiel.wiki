@@ -109,31 +109,29 @@ S6/Fernmeldeführer | 98
 
 Fachgruppe / Zug |   | Fahrzeug | Rufname
 -- | -- | -- | --
-FG Räumen | FGr R | LKW K9 | 41/62
-FG Räumen | FGr R | BRmG R | 41/72
-FG Räumen | FGr R | Anh DLE | 41/00
-FG Räumen | FGr R | MLW 5 | 41/35
-FG Wassergefahren | FGr WG | Tauchkraftwagen | 36/56
-FG Wassergefahren | FGr WG | LKW Lkr 19 tm | 36/46
-FG Wassergefahren | FGr WG | Anh MzB | 36/85
-FG Wassergefahren | FGr WG | Anh SchlB | 36/86
-FG Wassergefahren | FGr WG | Anh MzAB | 36/81
-FG Ortung | FGr O | MTW-O | 44/25
-FG Ortung | FGr O | Anh Hund | 44/00
-FG Wasserschaden/Pumpen | FGr WS | MLW 4 | 47/34
-FG Wasserschaden/Pumpen | FGr WS | Anh SwPu | 47/00
-FG Wasserschaden/Pumpen | FGr WS | LKW 7 Lbw (FGr WP) | 47/43
-FG Wasserschaden/Pumpen | FGr WS | Anh 7 | 47/00
-FG Schwere Bergung | FGr SB | MzGW SB | 38/55
-FG Elektroversorgung | FGr E | LKW 7 Lbw (FGr E) | 32/43
-FG Elektroversorgung | FGr E | NEA200 | 32/00
 | 1. Technischer Zug | 1. TZ | MTW-TZ | 21/10
 | 1. Technischer Zug | 1. TZ | GKW | 22/51
 | 1. Technischer Zug | 1. TZ | MzGW (FGr N) | 24/54
 | 2. Technischer Zug | 2. TZ | MTW-TZ | 26/10
 | 2. Technischer Zug | 2. TZ | GKW | 27/51
-| 2. Technischer Zug | 2. TZ | MzGW (FGr N) | 28/54
 | 2. Technischer Zug | 2. TZ | NEA50 (Fgr N) | 28/00
-
-
+| 2. Technischer Zug | 2. TZ | MzGW (FGr N) | 28/54
+FG Elektroversorgung | FGr E | NEA200 | 32/00
+FG Elektroversorgung | FGr E | LKW 7 Lbw (FGr E) | 32/43
+FG Wassergefahren | FGr WG | LKW Lkr 19 tm | 36/46
+FG Wassergefahren | FGr WG | Tauchkraftwagen | 36/56
+FG Wassergefahren | FGr WG | Anh MzAB | 36/81
+FG Wassergefahren | FGr WG | Anh MzB | 36/85
+FG Wassergefahren | FGr WG | Anh SchlB | 36/86
+FG Schwere Bergung | FGr SB | MzGW SB | 38/55
+FG Räumen | FGr R | Anh DLE | 41/00
+FG Räumen | FGr R | MLW 5 | 41/35
+FG Räumen | FGr R | LKW K9 | 41/62
+FG Räumen | FGr R | BRmG R | 41/72
+FG Ortung | FGr O | Anh Hund | 44/00
+FG Ortung | FGr O | MTW-O | 44/25
+FG Wasserschaden/Pumpen | FGr WS | Anh SwPu | 47/00
+FG Wasserschaden/Pumpen | FGr WS | Anh 7 | 47/00
+FG Wasserschaden/Pumpen | FGr WS | MLW 4 | 47/34
+FG Wasserschaden/Pumpen | FGr WS | LKW 7 Lbw (FGr WP) | 47/43
 
