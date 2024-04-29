@@ -46,6 +46,7 @@ Trupp Einsatzstellensicherung | 75
 Trupp Unbemannte Luftfahrtsysteme | 76
 Einheiten Örtliche Gefahrenabwehr | 79
 
+> Quelle: https://thwiki.org/t=Funkrufname
 
 # Fahrzeugkennungen
 
@@ -99,3 +100,5 @@ Stellvertreter von 91 | 92
 Fachberater | 94 - 96
 Leiter einer THW-Führungsstelle im Einsatz | 97
 S6/Fernmeldeführer | 98
+
+> Quelle: https://thwiki.org/t=Funkrufname
